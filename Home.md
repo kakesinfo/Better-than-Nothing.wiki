@@ -89,6 +89,7 @@
 * **Basic lighting and materials** https://www.youtube.com/watch?v=YnBhJbQZLuE
 * **Energy conservation** https://www.rorydriscoll.com/2009/01/25/energy-conservation-in-games/
 * **Tone Mapping** https://knarkowicz.wordpress.com/2016/01/06/aces-filmic-tone-mapping-curve/
+* **Screen Space Shadows** https://www.bendstudio.com/blog/inside-bend-screen-space-shadows
 
 **Terrain generation**
 
